@@ -1,23 +1,37 @@
-# 🤖 Hello, I'm Ndubuisi or Ndu for short | Data Engineer & ETL Specialist
+# 🧬 Hello, I'm Omodariola Abiola | Cloud Bioinformatics & Scientific Data Engineer
 
-I engineer automated Python ETL pipelines, advanced text-sanitization workflows, and data pipelines for commercial analytics and bioinformatics.
+I combine a **B.Sc. in Microbiology** and clinical laboratory experience with **Python data engineering, automated ETL, and reproducible cloud workflows** to turn raw biological and genomic datasets into scalable insights.
+
+📍 **Location:** Ibadan, Nigeria *(Open to Relocation — Eligible for Ireland Critical Skills Employment Permit)*  
+🎯 **Focus:** Reproducible Genomics Pipelines, Microbial Bioinformatics & Cloud Data Engineering
+
+---
 
 ## 🛠️ Tech Stack & Capabilities
-- **Languages:** Python (Pandas, NumPy, Regex, Biopython), Bash/Linux Terminal
-- **Data Engineering:** Automated ETL Pipelines, Data Quality Assurance, Exploratory Data Analysis (EDA)
 
-## 📦 Production Portfolio & Assets
+- **Bioinformatics & Genomics:** Biopython, Sequence Alignment & Mutation Parsing, Gene Expression (GEO Microarray) Analysis, Biological Data Quality Control
+- **Workflow & Cloud Engineering *(Active Build)*:** Nextflow, Docker Containerization, AWS (`S3`, `EC2`, `Batch`), Linux/Bash Scripting, Git/GitHub
+- **Data Science & ETL:** Python (`Pandas`, `NumPy`, `Regex`, `Scikit-learn`), SQL, Automated Data Sanitization & Feature Engineering
+- **Wet-Lab & Clinical Domain:** Clinical Microbiology Diagnostics, Standard Operating Procedures (SOPs), Laboratory Data Integrity
 
-### 🧬 Bioinformatics & Genomic Data Science
-- **[SARS-CoV-2 Genomic Architecture Analysis](link-to-repo):** Custom sequence analysis pipeline built in Python utilizing string manipulation to parse genomic alignments, identify mutations, and trace viral structural transformations.
-- **[Geo Micro-Array Dataset Exploratory Analysis](link-to-repo):** High-dimensional EDA and text-cleaning pipelines optimized to extract gene expression arrays and sanitize messy index noise.
+---
 
-### 💼 Commercial Automation & Enterprise ETL
-- **[Automated Forex Trend & Volatility Analyzer](link-to-repo):** High-velocity Python engine that ingests live market parameters, processes asset volatility scripts, and computes clean trend signals.
-- **[Telco Customer Churn Pipeline Optimization](link-to-repo):** End-to-end data processing workflow mapping messy customer profiles, treating null variables, and engineering features for predictive data models.
-- **[Airbnb NYC 2019 Structural EDA](link-to-repo):** Complete geospatial and pricing data sanitation layout, parsing erratic strings and mapping regional inventory parameters cleanly.
-- **[Titanic Predictive Feature Engineering Lab](link-to-repo):** Classic data quality sandbox focused on mathematical imputation, out-of-bounds drop constraints, and data type standardizations.
+## 📦 Featured Bioinformatics & Data Engineering Projects
 
-## 📨 Connect with the Laboratory
-- 💼 **Available for:** Remote Engineering Contracts, White-Label Agency Subcontracting, and Research Placements.
-- 📬 **Inbox Channel:** www.linkedin.com/in/ndubuisi-akin-00b243209
+### 🧬 Genomics & Computational Biology
+- **[SARS-CoV-2 Genomic Architecture Analysis](https://github.com):** Custom Python sequence-analysis workflow that parses viral genomic alignments, detects structural mutations, and traces evolutionary transformations.
+- **[GEO Microarray Gene Expression EDA](https://github.com):** High-dimensional exploratory data analysis and text-sanitization pipeline built to extract gene expression arrays and eliminate index noise from Gene Expression Omnibus datasets.
+- **Automated Microbial FASTQ QC Pipeline *(In Progress)*:** Containerized Bash/Python and Docker workflow for reproducible quality control and read trimming on bacterial sequencing data.
+
+### ⚙️ Production ETL & Large-Scale Data Engineering
+- **7-Gate Automated Python ETL Utility:** Production-grade ingestion and validation architecture featuring automated schema verification, anomaly filtering, and standardized warehouse mapping.
+- **[Telco Customer Churn Pipeline Optimization](https://github.com):** End-to-end preprocessing, null handling, and predictive modeling workflow (`Random Forest`, `XGBoost`).
+- **[Airbnb NYC 2019 Structural EDA](https://github.com):** Large-scale geospatial and pricing data sanitization pipeline across 48,000+ records.
+
+---
+
+## 📨 Let's Connect
+
+- 💼 **Open to:** Bioinformatics Engineer, Scientific Data Engineer & Computational Biology Opportunities (Dublin / Ireland / Remote)
+- 🔗 **LinkedIn:** [Omodariola Abiola](https://linkedin.com)
+- 📧 **Email:** Abioladaniel501@gmail.com
